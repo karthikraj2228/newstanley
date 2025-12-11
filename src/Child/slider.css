@@ -1,0 +1,208 @@
+/* Container */
+.carousel-wrap {
+  width: 100%;
+  display: block;
+}
+
+/* Visual container and responsive heights */
+.carousel-container {
+  position: relative;
+  width: 100%;
+  height: 60vh;          /* desktop */
+  max-height: 900px;
+  overflow: hidden;
+  background: #000;
+}
+
+/* Slide */
+.carousel-slide {
+  position: relative;
+  width: 100%;
+  height: 60vh;
+  min-height: 380px;
+  display: block;
+}
+
+/* Image behavior */
+.carousel-image {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center;
+  display: block;
+}
+
+/* subtle dark gradient to help text readability */
+.carousel-slide::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  z-index: 10;
+  background: linear-gradient(180deg, rgba(0,0,0,0.08) 0%, rgba(0,0,0,0.45) 80%);
+  pointer-events: none;
+}
+
+/* Overlay panel */
+.carousel-overlay {
+  position: absolute;
+  inset: auto 0 0 0;
+  z-index: 20;
+  display: flex;
+  justify-content: center;
+  align-items: flex-end;
+  pointer-events: none; /* allow overlay button to be clickable via inner wrapper */
+  padding: 24px;
+}
+
+.overlay-inner {
+  pointer-events: auto;
+  max-width: 720px;
+  width: calc(100% - 48px);
+  background: linear-gradient(180deg, rgba(20,20,20,0.04), rgba(15,15,15,0.12));
+  padding: 20px;
+  border-radius: 12px;
+  backdrop-filter: blur(6px);
+  color: #fff;
+  text-align: left;
+  box-shadow: 0 10px 30px rgba(0,0,0,0.35);
+}
+
+/* text */
+.overlay-title {
+  font-size: 34px;
+  line-height: 1.05;
+  margin: 0 0 8px 0;
+  font-weight: 700;
+  color: #fff;
+}
+
+.overlay-text {
+  font-size: 16px;
+  margin: 0 0 14px 0;
+  color: rgba(255,255,255,0.92);
+}
+
+/* Read button */
+.read-btn {
+  display: inline-block;
+  background: linear-gradient(90deg,#4A67FF,#6F8CFF);
+  color: #fff;
+  padding: 10px 18px;
+  border-radius: 999px;
+  text-decoration: none;
+  font-weight: 600;
+  transition: transform .18s ease, box-shadow .18s ease, opacity .18s;
+  box-shadow: 0 8px 20px rgba(74,103,255,0.18);
+}
+
+.read-btn:hover,
+.read-btn:focus {
+  transform: translateY(-3px);
+  box-shadow: 0 14px 30px rgba(74,103,255,0.22);
+}
+
+/* Prev/Next buttons - Desktop */
+.carousel-btn {
+  position: absolute;
+  top: 50%;
+  transform: translateY(-50%);
+  z-index: 30;
+  background: rgba(255,255,255,0.06);
+  color: #fff;
+  border: none;
+  padding: 12px 14px;
+  font-size: 24px;
+  border-radius: 999px;
+  cursor: pointer;
+  transition: background .12s ease, transform .12s ease;
+  backdrop-filter: blur(6px);
+  box-shadow: 0 6px 18px rgba(0,0,0,0.3);
+}
+
+.carousel-btn:hover { transform: translateY(-50%) scale(1.05); background: rgba(255,255,255,0.12); }
+
+.carousel-btn.prev { left: 22px; }
+.carousel-btn.next { right: 22px; }
+
+/* Dots */
+.slick-dots {
+  position: absolute;
+  bottom: 18px;
+  left: 50%;
+  transform: translateX(-50%);
+  z-index: 35;
+  display: flex !important;
+  gap: 8px;
+}
+
+.slick-dots li button:before {
+  font-size: 10px;
+  color: rgba(255,255,255,0.75);
+  opacity: 1;
+}
+
+.slick-dots li.slick-active button:before { color: #fff; opacity: 1; }
+
+/* ====================== Responsive tweaks ====================== */
+
+/* Tablet */
+@media (max-width: 1024px) {
+  .carousel-container,
+  .carousel-slide { height: 60vh; }
+  .overlay-title { font-size: 28px; }
+  .overlay-text { font-size: 15px; }
+  .overlay-inner { padding: 16px; }
+}
+
+/* Mobile: center overlay and stack */
+@media (max-width: 768px) {
+  .carousel-container,
+  .carousel-slide { height: 55vh; min-height: 360px; }
+
+  .carousel-overlay {
+    align-items: center;
+    padding: 14px;
+  }
+
+  .overlay-inner {
+    width: 100%;
+    max-width: 560px;
+    text-align: center;
+    padding: 14px;
+    border-radius: 10px;
+  }
+
+  .overlay-title { font-size: 20px; }
+  .overlay-text { font-size: 14px; margin-bottom: 12px; }
+
+  /* Read button becomes full-width on very small screens */
+  .read-btn {
+    display: inline-block;
+    width: 160px;
+    text-align: center;
+    padding: 10px 14px;
+  }
+
+  /* Move prev/next to bottom corners and smaller */
+  .carousel-btn {
+    top: auto;
+    bottom: 18px;
+    transform: none;
+    padding: 8px 10px;
+    font-size: 18px;
+    border-radius: 8px;
+    background: rgba(0,0,0,0.5);
+  }
+  .carousel-btn.prev { left: 14px; }
+  .carousel-btn.next { right: 14px; }
+
+  .slick-dots { bottom: 62px; }
+}
+
+/* Very small phones */
+@media (max-width: 420px) {
+  .read-btn { width: 140px; font-size: 15px; }
+  .overlay-title { font-size: 18px; }
+  .overlay-text { font-size: 13px; }
+  .carousel-container, .carousel-slide { height: 48vh; min-height: 300px; }
+}
