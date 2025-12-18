@@ -4341,7 +4341,7 @@ input:focus, input:focus-visible {
 }
 
 .max-w-620-px {
-    max-width: 620px;
+    /* max-width: 620px; */
 }
 
 .max-w-672-px {
@@ -8216,7 +8216,8 @@ svg.radial-progress text {
 /* ==================== Breadcrumb Start Here ==================== */
 .breadcrumb {
     padding-block-start: 270px;
-    padding-block-end: 170px;
+    /* padding-block-end: 170px; */
+    padding-block-end: 50px !important;
 }
 
 /* ==================== Breadcrumb End Here ==================== */

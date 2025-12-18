@@ -165,7 +165,7 @@ const Footer = () => {
                         R. Stanley is an Indian Postgraduate Building Engineer, from IIT Chennai, turned Bible Teacher. His spoken and written materials are Rich in Biblical content, Sound in Doctrine, Balanced in emphasis and Down-to-Earth practical. All through his ministerial years he has been writing, mostly to edify God’s people. He has authored over 30 books, of which his 432-page Daily Devotional, BETTER EVERYDAY and 416-page PRAYER EVERYDAY are classics. He founded the Blessing Youth Mission in 1971 and retired from the administrative leadership in 2003.
                      </p>
                 </div>
-                <div className="col-xl-3 col-sm-4 col-xs-6" data-aos="fade-up" data-aos-duration="600">
+                <div className="col-xl-4 col-sm-4 col-xs-12" data-aos="fade-up" data-aos-duration="600">
                     <div className="">
                         <h5 className="fw-medium tw-mb-4 splitTextStyleOne">Mail Us</h5>
                         <ul className="d-flex flex-column tw-gap-1">
@@ -195,24 +195,24 @@ const Footer = () => {
                         </ul>
                     </div>
                 </div>
-                <div className="col-xl-2 col-sm-4 col-xs-6" data-aos="fade-up" data-aos-duration="700">
+                <div className="col-xl-3 col-sm-4 col-xs-6" data-aos="fade-up" data-aos-duration="700">
                     <div className="">
                         <h5 className="fw-medium tw-mb-8 splitTextStyleOne">Follow Us </h5>
                         <ul className="d-flex flex-column tw-gap-4">
                             <li>
-                               <a href="javascript:void(0)" className="hover-arrow-start text-neutral-600 hover-text-heading hover-underline hover--translate-y-1 active--translate-y-scale-9 fw-bold">   <FaYoutube size={22} /> Youtube</a>
+                               <a href="https://www.youtube.com/channel/UCxr4LtJI91aExo5yfo0ROXA/playlists" className="hover-arrow-start text-neutral-600 hover-text-heading hover-underline hover--translate-y-1 active--translate-y-scale-9 fw-bold">   <FaYoutube size={22} /> Youtube</a>
                             </li>
                             <li>
-                                <a href="javascript:void(0)" className="hover-arrow-start text-neutral-600 hover-text-heading hover-underline hover--translate-y-1 active--translate-y-scale-9 fw-bold"><DiAndroid size={22} /> Android App</a>
+                                <a href="https://play.google.com/store/apps/details?id=com.alwin.bettereverydayv2" className="hover-arrow-start text-neutral-600 hover-text-heading hover-underline hover--translate-y-1 active--translate-y-scale-9 fw-bold"><DiAndroid size={22} /> Android App</a>
                             </li>
                             <li>
-                                <a href="javascript:void(0)" className="hover-arrow-start text-neutral-600 hover-text-heading hover-underline hover--translate-y-1 active--translate-y-scale-9 fw-bold"><AiFillSpotify size={22}/> Spotify</a>
+                                <a href="https://open.spotify.com/show/1Ug52RnpK0JgIPXeyOkQ9i" className="hover-arrow-start text-neutral-600 hover-text-heading hover-underline hover--translate-y-1 active--translate-y-scale-9 fw-bold"><AiFillSpotify size={22}/> Spotify</a>
                             </li>
                            
                         </ul>
                     </div>
                 </div>
-                <div className="col-xl-2 col-sm-4 col-xs-6" data-aos="fade-up" data-aos-duration="800">
+                {/* <div className="col-xl-2 col-sm-4 col-xs-6" data-aos="fade-up" data-aos-duration="800">
                     <div className="">
                         <h5 className="fw-medium tw-mb-8 splitTextStyleOne">Service</h5>
                         <ul className="d-flex flex-column tw-gap-4">
@@ -233,7 +233,7 @@ const Footer = () => {
                             </li>
                         </ul>
                     </div>
-                </div>
+                </div> */}
                 <div className="col-xl-5 col-lg-6" data-aos="fade-up" data-aos-duration="900">
                     <div className="ps-xl-5">
                         <h5 className="fw-medium tw-mb-8 splitTextStyleOne">For ordering hard copies of our Books & Booklets:-</h5>
@@ -286,12 +286,12 @@ const Footer = () => {
                         {/* <a href="https://themeforest.net/user/wowtheme7" className="fw-bold text-gradient-teal hover-underline hover--translate-y-1 active--translate-y-scale-9">WowTheme7</a> */}
                          -   All Rights Reserved by StanleyOnBible
                     </p>
-                    <div className="d-flex align-items-center tw-gap-6">
+                    {/* <div className="d-flex align-items-center tw-gap-6">
                         <a href="javascript:void(0)" className="text-neutral-600 fw-semibold hover-text-heading hover-text-neutral-900 hover-underline hover--translate-y-1 active--translate-y-scale-9">Faqs</a>
                         <a href="javascript:void(0)" className="text-neutral-600 fw-semibold hover-text-heading hover-text-neutral-900 hover-underline hover--translate-y-1 active--translate-y-scale-9">Setting</a>
                         <a href="javascript:void(0)" className="text-neutral-600 fw-semibold hover-text-heading hover-text-neutral-900 hover-underline hover--translate-y-1 active--translate-y-scale-9">Privacy</a>
                         <a href="contact" className="text-neutral-600 fw-semibold hover-text-heading hover-text-neutral-900 hover-underline hover--translate-y-1 active--translate-y-scale-9">Contact</a>
-                    </div>
+                    </div> */}
                 </div>
             </div>
         </div>

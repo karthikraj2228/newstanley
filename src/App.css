@@ -1,7 +1,7 @@
 /* Wrapper background for description */
 .breadcrumb {
     padding-block-start: 170px !important;
-    padding-block-end: 170px !important;
+    padding-block-end: 50px !important;
 }
 .desc-box {
   background-color: #f6f8fa;   /* Light grey smooth background */
